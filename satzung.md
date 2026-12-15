@@ -426,5 +426,5 @@ Datenschutzrichtlinie erlassen.
 **§ 19 Inkrafttreten der Satzung**
 
 Diese Satzung tritt mit Wirkung vom 01.01.2027 in Kraft.
-Änderungen der Satzung treten mit der Eintragung in das
+Änderungen der Satzung treten mit ihrer Eintragung in das
 Vereinsregister beim Amtsgericht Leipzig in Kraft.
