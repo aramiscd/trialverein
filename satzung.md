@@ -109,8 +109,8 @@ Stimmberechtigt sind Mitglieder ab 18 Jahren.
 
 Die Mitgliedschaft eines Vereinsmitglieds endet durch
 Austritt, Ausschluss oder Tod.
-Der Austritt kann nur **zum 31.12.** eines Kalenderjahres
-durch schriftliche Erklärung gegenüber dem Vorstand erklärt
+Der Austritt kann nur zum 31.12. eines Kalenderjahres durch
+schriftliche Erklärung gegenüber dem Vorstand erklärt
 werden.
 Die Kündigung muss 4 Wochen vor Ende des jeweiligen Jahres
 erfolgen.
@@ -122,16 +122,16 @@ Vorstand beschlossen werden, wenn das Mitglied
 * Anordnungen oder Beschlüsse der Vereinsorgane nicht
   befolgt,
 * mit der Zahlung seiner finanziellen Verpflichtungen
-  gegenüber dem Verein trotz ***zweimaliger***
-  schriftlicher Mahnung im Rückstand ist.
+  gegenüber dem Verein trotz zweimaliger schriftlicher
+  Mahnung im Rückstand ist.
 
 Vor der Entscheidung über den Ausschluss hat der Vorstand
-dem Mitglied Gelegenheit zu geben, sich
-***mündlich oder schriftlich*** zu äußern.
+dem Mitglied Gelegenheit zu geben, sich mündlich oder
+schriftlich zu äußern.
 Hierzu ist das Mitglied unter Einhaltung einer Mindestfrist
-von *zehn* Tagen schriftlich aufzufordern.
+von zehn Tagen schriftlich aufzufordern.
 Der Beschluss über den Ausschluss bedarf einer
-***2/3\-Mehrheit*** der anwesenden Vorstandsmitglieder.
+2/3\-Mehrheit der anwesenden Vorstandsmitglieder.
 Die Entscheidung ist schriftlich begründet und per
 eingeschriebenem Brief dem Betroffenen bekannt zu geben.
 Gegen diesen Ausschlussbeschluss steht dem Betroffenen kein
@@ -165,11 +165,11 @@ Sie kann als Präsenz-, Hybrid- oder Onlineveranstaltung
 abgehalten werden.
 Die Entscheidung darüber obliegt dem Vereinsvorstand.
 Mitgliederversammlungen sind vom Vorstand durch
-schriftliche Einladung mit einer
-***Frist*** von ***4 Wochen*** und unter Bekanntgabe der
-vorläufigen Tagesordnung einzuberufen.
+schriftliche Einladung mit einer Frist von 4 Wochen und
+unter Bekanntgabe der vorläufigen Tagesordnung
+einzuberufen.
 Die Tagesordnung ist zu ergänzen, wenn dies ein Mitglied
-bis spätestens ***zwei Wochen*** vor dem angesetzten Termin
+bis spätestens 2 Wochen vor dem angesetzten Termin
 schriftlich fordert.
 Die Ergänzungen sind zu Beginn der Versammlung bekannt zu
 machen.
@@ -184,11 +184,11 @@ einfacher Stimmenmehrheit der abgegebenen, gültigen
 Stimmen.
 Stimmenthaltungen sowie ungültige Stimmen werden nicht
 gezählt.
-Satzungsänderungen bedürfen einer ***3/4–Mehrheit*** der
+Satzungsänderungen bedürfen einer 3/4–Mehrheit der
 anwesenden stimmberechtigten Mitglieder.
 Für die Durchführung der Wahlen gilt die Wahlordnung.
 Von der Mitgliederversammlung ist ein Protokoll
-anzufertigen und von ***zwei*** vertretungsberechtigten
+anzufertigen und von 2 vertretungsberechtigten
 Vorstandsmitgliedern zu unterzeichnen.
 
 
@@ -196,9 +196,9 @@ Vorstandsmitgliedern zu unterzeichnen.
 
 Eine außerordentliche Mitgliederversammlung ist
 durchzuführen, wenn es im Interesse des Vereins
-erforderlich ist, oder wenn es
-***mind. 1/4  aller Vereinsmitglieder*** unter Angabe des
-Zwecks und des Grundes gegenüber dem Vorstand verlangen.
+erforderlich ist, oder wenn es mindestens 1/4  aller
+Vereinsmitglieder unter Angabe des Zwecks und des Grundes
+gegenüber dem Vorstand verlangen.
 Die Einberufung erfolgt schriftlich unter Angabe derd
 Tagesordnung durch den Vorstand mit einer Frist von 2
 Wochen.
@@ -228,8 +228,8 @@ Der Vorstand organisiert seine Arbeit und die Verteilung
 seiner Aufgaben eigenständig.
 Er kann hierzu interne Zuständigkeiten festlegen und eine
 Geschäftsordnung beschließen.
-Der Vorstand ist beschlussfähig, wenn
-***mindestens die Hälfte der Mitglieder*** anwesend sind.
+Der Vorstand ist beschlussfähig, wenn mindestens die Hälfte
+der Mitglieder anwesend sind.
 Beschlüsse werden mit einfacher Mehrheit gefasst.
 Stimmenthaltungen und ungültige Stimmen werden nicht
 gezählt.
@@ -307,8 +307,7 @@ Beitragsschuld besteht nicht.
 
 Die AG Trial wird vom Vorstand gerichtlich und
 außergerichtlich vertreten.
-Jeweils ***zwei*** von ihnen vertreten den Verein
-gemeinsam.
+Jeweils 2 von ihnen vertreten den Verein gemeinsam.
 
 
 **§ 13 Geschäftsstelle**
@@ -426,7 +425,6 @@ Datenschutzrichtlinie erlassen.
 
 **§ 19 Inkrafttreten der Satzung**
 
-Diese Satzung tritt mit Wirkung vom ***01.01.2027*** in
-Kraft.
+Diese Satzung tritt mit Wirkung vom 01.01.2027 in Kraft.
 Änderungen der Satzung treten mit der Eintragung in das
 Vereinsregister beim Amtsgericht Leipzig in Kraft.
