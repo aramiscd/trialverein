@@ -199,7 +199,7 @@ durchzuführen, wenn es im Interesse des Vereins
 erforderlich ist, oder wenn es mindestens 1/4  aller
 Vereinsmitglieder unter Angabe des Zwecks und des Grundes
 gegenüber dem Vorstand verlangen.
-Die Einberufung erfolgt schriftlich unter Angabe derd
+Die Einberufung erfolgt schriftlich unter Angabe der
 Tagesordnung durch den Vorstand mit einer Frist von 2
 Wochen.
 Ablauf, Ladung und Abstimmung regeln sich analog § 8 der
