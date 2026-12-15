@@ -202,7 +202,7 @@ Zwecks und des Grundes gegenüber dem Vorstand verlangen.
 Die Einberufung erfolgt schriftlich unter Angabe derd
 Tagesordnung durch den Vorstand mit einer Frist von 2
 Wochen.
-Ablauf, Ladung und Abstimmung regeln sich analog § 9 der
+Ablauf, Ladung und Abstimmung regeln sich analog § 8 der
 Satzung.
 
 
