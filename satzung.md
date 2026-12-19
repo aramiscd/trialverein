@@ -4,27 +4,27 @@ eingereicht werden \!\!\!**
 
 # Satzung
 
-**Arbeitsgemeinschaft Trialsportwesen zur Förderung und
+**Das Kollektiv Trialsportwesen zur Förderung und
 Entwicklung der Körperertüchtigung und Körperbeherrschung
 durch Geländesportausübung und Hindernisüberwindung mit dem
 Zweirad Leipzig e.V.**
 
-Kurz: AG Trial
+Kurz: Trials Collective Leipzig e.V.
 
 **vom 01.01.2027**
 
 
 **§ 1 Name, Begriff, Sitz**
 
-Die Arbeitsgemeinschaft Trialsportwesen zur Förderung und
-Entwicklung der Körperertüchtigung und Körperbeherrschung
-durch Geländesportausübung und Hindernisüberwindung mit dem
-Zweirad Leipzig e.V. \- folgend AG Trial \- ist ein auf
-freiwilliger Grundlage beruhender Zusammenschluss von
-Mitgliedern, die Sport mit dem Ziel der körperlichen
-Vervollkommnung und der gesundheitlichen Freizeitgestaltung
-pflegen und fördern.
-Die AG Trial hat ihren Sitz in Leipzig und ist in das
+Das Kollektiv Trialsportwesen zur Förderung und Entwicklung
+der Körperertüchtigung und Körperbeherrschung durch
+Geländesportausübung und Hindernisüberwindung mit dem
+Zweirad Leipzig e.V. -- kurz: Trials Collective Leipzig
+e.V., nachfolgend "der Verein" -- ist ein auf freiwilliger
+Grundlage beruhender Zusammenschluss von Mitgliedern, die
+Sport mit dem Ziel der körperlichen Vervollkommnung und der
+gesundheitlichen Freizeitgestaltung pflegen und fördern.
+Der Verein hat ihren Sitz in Leipzig und ist in das
 Vereinsregister Leipzig unter der Nummer ____________
 eingetragen.
 Sie ist Mitglied im Stadtsportbund Leipzig e.V. und im
@@ -34,7 +34,7 @@ Das Geschäftsjahr ist das Kalenderjahr.
 
 **§ 2 Zweck**
 
-Die AG Trial fördert und pflegt den Sport in seiner
+Der Verein fördert und pflegt den Sport in seiner
 Gesamtheit.
 Der Satzungszweck wird insbesondere verwirklicht durch:
 
@@ -46,22 +46,22 @@ Der Satzungszweck wird insbesondere verwirklicht durch:
 
 **§ 3 Grundsätze**
 
-Die AG Trial verfolgt ausschließlich und unmittelbar
+Der Verein verfolgt ausschließlich und unmittelbar
 gemeinnützige Zwecke im Sinne des Abschnitts
 „Steuerbegünstigte Zwecke“ der Abgabenordnung.
 Ihre Organe arbeiten ehrenamtlich.
-Die AG Trial ist selbstlos tätig, sie verfolgt nicht in
+Der Verein ist selbstlos tätig, sie verfolgt nicht in
 erster Linie eigenwirtschaftliche Zwecke.
 Die Mitglieder haben nicht teil am Vereinsvermögen.
-Mitglieder erhalten keine Zuwendungen aus den Mitteln der
-AG Trial.
-Mittel der AG Trial dürfen nur für satzungsgemäße Zwecke
+Mitglieder erhalten keine Zuwendungen aus den Mitteln des
+Vereins.
+Mittel des Vereins dürfen nur für satzungsgemäße Zwecke
 verwendet werden.
-Es darf keine Person durch Ausgaben, die dem Zweck der
-AG Trial fremd sind, oder durch unverhältnismäßig hohe
+Es darf keine Person durch Ausgaben, die dem Zweck des
+Vereins fremd sind, oder durch unverhältnismäßig hohe
 Vergütungen begünstigt werden.
-Die AG Trial ist politisch und konfessionell neutral.
-Die AG Trial ist offen für alle sportinteressierten
+Der Verein ist politisch und konfessionell neutral.
+Der Verein ist offen für alle sportinteressierten
 Menschen, unabhängig von ihrer Herkunft,
 Staatsangehörigkeit, ethnischen Zugehörigkeit, Religion,
 Weltanschauung oder gesellschaftlichen Stellung.
@@ -69,7 +69,7 @@ Weltanschauung oder gesellschaftlichen Stellung.
 
 **§ 4 Rechtsgrundlagen**
 
-Rechtsgrundlagen der AG Trial sind die Satzung und die
+Rechtsgrundlagen des Vereins sind die Satzung und die
 Ordnungen, die sie zur Durchführung ihrer Aufgaben
 beschließt.
 Die Ordnungen dürfen nicht im Widerspruch zur Satzung
@@ -140,7 +140,7 @@ Beschwerderecht zu.
 
 **§ 7 Organe des Vereins**
 
-Vereinsorgane der AG Trial sind
+Vereinsorgane des Vereins sind
 
 * die Mitgliederversammlung,
 * der Vorstand.
@@ -163,7 +163,7 @@ Die ordentliche Mitgliederversammlung findet einmal im Jahr
 statt.
 Sie kann als Präsenz-, Hybrid- oder Onlineveranstaltung
 abgehalten werden.
-Die Entscheidung darüber obliegt dem Vereinsvorstand.
+Die Entscheidung darüber obliegt Vorstand.
 Mitgliederversammlungen sind vom Vorstand durch
 schriftliche Einladung mit einer Frist von 4 Wochen und
 unter Bekanntgabe der vorläufigen Tagesordnung
@@ -171,8 +171,8 @@ einzuberufen.
 Die Tagesordnung ist zu ergänzen, wenn dies ein Mitglied
 bis spätestens 2 Wochen vor dem angesetzten Termin
 schriftlich fordert.
-Die Ergänzungen sind zu Beginn der Versammlung bekannt zu
-machen.
+Die Ergänzungen sind zu Beginn der Mitgliederversammlung
+bekannt zu machen.
 Die Einladung gilt als zugestellt, wenn sie 3 Tage vor Ende
 der Ladungsfrist an die letzte vom Mitglied beim Verein
 hinterlegte Adresse oder Mailadresse versendet wurde.
@@ -208,7 +208,7 @@ Satzung.
 
 **§ 10 Der Vorstand**
 
-Der Vorstand der AG Trial im Sinne des § 26 BGB besteht aus
+Der Vorstand des Vereins im Sinne des § 26 BGB besteht aus
 mindestens zwei und höchstens sieben Personen.
 Die Mitglieder des Vorstands werden von der
 Mitgliederversammlung gewählt.
@@ -271,7 +271,7 @@ Der Vorstand kann hierzu eine Beitragsordnung beschließen
 und ändern.
 Die Beitragsordnung kann dann auch weitere Regelungen wie
 Zahlungsmodalitäten und Fälligkeiten regeln.
-Ehrenmitglieder können durch Beschluss des Vorstands von
+Ehrenmitglieder können durch Beschluss des Vorstandes von
 der Beitragspflicht befreit werden.
 Gebühren können erhoben werden für die Finanzierung
 besonderer Angebote des Vereins, die über die allgemeinen
@@ -305,15 +305,15 @@ Beitragsschuld besteht nicht.
 
 **§ 12 Rechtsvertretung**
 
-Die AG Trial wird vom Vorstand gerichtlich und
+Der Verein wird vom Vorstand gerichtlich und
 außergerichtlich vertreten.
 Jeweils 2 von ihnen vertreten den Verein gemeinsam.
 
 
 **§ 13 Geschäftsstelle**
 
-Der Vorstand ist befugt, zur Wahrnehmung der Aufgaben der
-AG Trial einen hauptamtlichen Geschäftsführer zu bestellen
+Der Vorstand ist befugt, zur Wahrnehmung der Aufgaben des
+Vereins einen hauptamtlichen Geschäftsführer zu bestellen
 und eine Geschäftsstelle mit hauptamtlichen Mitarbeitern zu
 führen.
 
@@ -383,7 +383,7 @@ Freistellung von Ansprüchen Dritter.
 Gerichtsstand ist die Stadt Leipzig.
 
 
-**§ 17 Auflösung der AG Trial**  		
+**§ 17 Auflösung des Vereins**
 
 Die Auflösung des Vereins kann ausschließlich durch
 Beschluss einer eigens zu diesem Zweck einberufenen
@@ -404,7 +404,7 @@ fällt das Vermögen des Vereins an den Stadtsportbund
 Leipzig e.V. der es unmittelbar und ausschließlich für
 gemeinnützige, mildtätige oder kirchliche Zwecke zu
 verwenden hat.
-Die Liquidation erfolgt durch den Vorstand der AG Trial.
+Die Liquidation erfolgt durch den Vorstand des Vereins.
 
 
 **§ 18 Datenschutzrichtlinie**
