@@ -24,10 +24,10 @@ e.V., nachfolgend "der Verein" -- ist ein auf freiwilliger
 Grundlage beruhender Zusammenschluss von Mitgliedern, die
 Sport mit dem Ziel der körperlichen Vervollkommnung und der
 gesundheitlichen Freizeitgestaltung pflegen und fördern.
-Der Verein hat ihren Sitz in Leipzig und ist in das
+Der Verein hat seinen Sitz in Leipzig und ist in das
 Vereinsregister Leipzig unter der Nummer ____________
 eingetragen.
-Sie ist Mitglied im Stadtsportbund Leipzig e.V. und im
+Er ist Mitglied im Stadtsportbund Leipzig e.V. und im
 Landessportbund Sachsen e.V.
 Das Geschäftsjahr ist das Kalenderjahr.
 
@@ -49,8 +49,8 @@ Der Satzungszweck wird insbesondere verwirklicht durch:
 Der Verein verfolgt ausschließlich und unmittelbar
 gemeinnützige Zwecke im Sinne des Abschnitts
 „Steuerbegünstigte Zwecke“ der Abgabenordnung.
-Ihre Organe arbeiten ehrenamtlich.
-Der Verein ist selbstlos tätig, sie verfolgt nicht in
+Seine Organe arbeiten ehrenamtlich.
+Der Verein ist selbstlos tätig, er verfolgt nicht in
 erster Linie eigenwirtschaftliche Zwecke.
 Die Mitglieder haben nicht teil am Vereinsvermögen.
 Mitglieder erhalten keine Zuwendungen aus den Mitteln des
@@ -70,7 +70,7 @@ Weltanschauung oder gesellschaftlichen Stellung.
 **§ 4 Rechtsgrundlagen**
 
 Rechtsgrundlagen des Vereins sind die Satzung und die
-Ordnungen, die sie zur Durchführung ihrer Aufgaben
+Ordnungen, die er zur Durchführung seiner Aufgaben
 beschließt.
 Die Ordnungen dürfen nicht im Widerspruch zur Satzung
 stehen.
@@ -129,7 +129,7 @@ Vor der Entscheidung über den Ausschluss hat der Vorstand
 dem Mitglied Gelegenheit zu geben, sich mündlich oder
 schriftlich zu äußern.
 Hierzu ist das Mitglied unter Einhaltung einer Mindestfrist
-von zehn Tagen schriftlich aufzufordern.
+von 10 Tagen schriftlich aufzufordern.
 Der Beschluss über den Ausschluss bedarf einer
 2/3\-Mehrheit der anwesenden Vorstandsmitglieder.
 Die Entscheidung ist schriftlich begründet und per
@@ -140,7 +140,7 @@ Beschwerderecht zu.
 
 **§ 7 Organe des Vereins**
 
-Vereinsorgane des Vereins sind
+Organe des Vereins sind
 
 * die Mitgliederversammlung,
 * der Vorstand.
@@ -163,27 +163,27 @@ Die ordentliche Mitgliederversammlung findet einmal im Jahr
 statt.
 Sie kann als Präsenz-, Hybrid- oder Onlineveranstaltung
 abgehalten werden.
-Die Entscheidung darüber obliegt Vorstand.
+Die Entscheidung darüber obliegt dem Vorstand.
 Mitgliederversammlungen sind vom Vorstand durch
 schriftliche Einladung mit einer Frist von 4 Wochen und
 unter Bekanntgabe der vorläufigen Tagesordnung
 einzuberufen.
-Die Tagesordnung ist zu ergänzen, wenn dies ein Mitglied
+Die Tagesordnung ist zu ergänzen, wenn ein Mitglied das
 bis spätestens 2 Wochen vor dem angesetzten Termin
 schriftlich fordert.
 Die Ergänzungen sind zu Beginn der Mitgliederversammlung
 bekannt zu machen.
 Die Einladung gilt als zugestellt, wenn sie 3 Tage vor Ende
 der Ladungsfrist an die letzte vom Mitglied beim Verein
-hinterlegte Adresse oder Mailadresse versendet wurde.
+hinterlegte ladungsfähige Anschrift oder E-Mail-Adresse
+versendet wurde.
 Fehlerhafte Angaben gehen zu Lasten des Mitgliedes.
 Die Mitgliederversammlung ist nach ordnungsgemäßer
 Einladung stets beschlussfähig.
 Die Mitgliederversammlung fasst ihre Beschlüsse mit
 einfacher Stimmenmehrheit der abgegebenen, gültigen
 Stimmen.
-Stimmenthaltungen sowie ungültige Stimmen werden nicht
-gezählt.
+Enthaltungen und ungültige Stimmen werden nicht gezählt.
 Satzungsänderungen bedürfen einer 3/4–Mehrheit der
 anwesenden stimmberechtigten Mitglieder.
 Für die Durchführung der Wahlen gilt die Wahlordnung.
@@ -219,9 +219,8 @@ Wiederwahl ist zulässig.
 Die Abberufung eines Vorstandsmitglieds durch die
 Mitgliederversammlung ist nur aus wichtigem Grund im Sinne
 des § 27 Abs. 2 BGB zulässig.
-Vorstandsmitglieder können nur Mitglieder des Vereins
-werden, die zum Zeitpunkt der Wahl das 18 Lebensjahr
-vollendet haben.
+Zu Vorstandsmitgliedern können nur volljährige
+Vereinsmitglieder gewählt werden.
 Der Verein wird gerichtlich und außergerichtlich durch
 jeweils zwei Vorstandsmitglieder gemeinsam vertreten.
 Der Vorstand organisiert seine Arbeit und die Verteilung
@@ -231,8 +230,7 @@ Geschäftsordnung beschließen.
 Der Vorstand ist beschlussfähig, wenn mindestens die Hälfte
 der Mitglieder anwesend sind.
 Beschlüsse werden mit einfacher Mehrheit gefasst.
-Stimmenthaltungen und ungültige Stimmen werden nicht
-gezählt.
+Enthaltungen und ungültige Stimmen werden nicht gezählt.
 Näheres zur Beschlussfassung kann der Vorstand in einer
 Geschäftsordnung regeln.
 Mit Beendigung der Mitgliedschaft im Verein endet auch das
@@ -254,10 +252,10 @@ Zu seinen Aufgaben zählen insbesondere die
 * Vorbereitung und Aufstellung des Haushaltplanes,
   Buchführung, Jahresbericht, Jahresplanung.
 
-Satzungsänderungen redaktioneller Art bzw.
-Satzungsänderungen, die durch das Finanzamt und/oder das
-Amtsgericht vorgegeben werden, können vom Vorstand mit
-einfacher Mehrheit beschlossen werden.
+Satzungsänderungen redaktioneller Art, und solche, die
+durch das Finanzamt oder das Amtsgericht vorgegeben werden,
+können vom Vorstand mit einfacher Mehrheit beschlossen
+werden.
 Diese Satzungsänderungen sind den Mitgliedern mit einer
 Frist von 4 Wochen nach Eintragung bekannt zu geben.
 
@@ -269,8 +267,8 @@ Gebühren und Umlagen, über deren Höhe der Vorstand
 entscheidet.
 Der Vorstand kann hierzu eine Beitragsordnung beschließen
 und ändern.
-Die Beitragsordnung kann dann auch weitere Regelungen wie
-Zahlungsmodalitäten und Fälligkeiten regeln.
+Die Beitragsordnung kann auch weitere Regelungen wie
+Zahlungsmodalitäten und Fälligkeiten enthalten.
 Ehrenmitglieder können durch Beschluss des Vorstandes von
 der Beitragspflicht befreit werden.
 Gebühren können erhoben werden für die Finanzierung
@@ -307,7 +305,8 @@ Beitragsschuld besteht nicht.
 
 Der Verein wird vom Vorstand gerichtlich und
 außergerichtlich vertreten.
-Jeweils 2 von ihnen vertreten den Verein gemeinsam.
+Jeweils 2 Vorstandsmitglieder vertreten den Verein
+gemeinsam.
 
 
 **§ 13 Geschäftsstelle**
@@ -320,15 +319,15 @@ führen.
 
 **§ 14 Vergütung für die Vereinstätigkeit**
 
-Die Vereins- und Organämter werden grundsätzlich
+Die Vereinsämter und Organämter werden grundsätzlich
 ehrenamtlich ausgeübt.
-Bei Bedarf können Vereins- und Organämter im Rahmen der
+Bei Bedarf können Vereinsämter und Organämter im Rahmen der
 haushaltrechtlichen Möglichkeiten entgeltlich auf der
 Grundlage eines Dienstvertrages oder gegen Zahlung einer
 Aufwandsentschädigung nach § 3 Nr. 26a EStG ausgeübt
 werden.
-Vereins- und Organämter können neben der Vergütung für die
-Vereinstätigkeit als Übungsleiter tätig werden.
+Vereinsämter und Organämter können neben der Vergütung für
+die Vereinstätigkeit als Übungsleiter tätig werden.
 Für diese Tätigkeit ist ein Übungsleitervertrag
 abzuschließen und die Vergütung erfolgt unabhängig von der
 Vergütung für die Vereinstätigkeit.
