@@ -149,8 +149,7 @@ Die Einladung erfolgt in Textform an die zuletzt
 mitgeteilte E-Mail-Adresse oder postalische Anschrift des
 Mitglieds.
 Die Einladung erfolgt mit einer Frist von 4 Wochen und
-unter Bekanntgabe der vorläufigen Tagesordnung
-einzuberufen.
+unter Bekanntgabe der vorläufigen Tagesordnung.
 Die Tagesordnung ist zu ergänzen, wenn ein Mitglied das
 bis spätestens 2 Wochen vor dem angesetzten Termin
 schriftlich fordert.
