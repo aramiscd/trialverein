@@ -23,11 +23,16 @@ Das Geschäftsjahr ist das Kalenderjahr.
 Zweck des Vereins ist die Förderung des Sports, insbesondere
 des Radsports mit einem Schwerpunkt im Fahrrad-Trial
 (§ 52 Abs. 2 Satz 1 Nr. 21 AO).
+Der Verein bietet seinen Mitgliedern einen regelmäßigen
+Trainings- und Übungsbetrieb.
+Die Angebote richten sich vorrangig an die Mitglieder,
+stehen aber auch Interessierten offen und beruhen nicht
+ausschließlich auf Kursen.
 
 Der Satzungszweck wird insbesondere verwirklicht durch:
 
-- die Durchführung von Trainings-, Übungs- und
-  Sportveranstaltungen,
+- die Durchführung von regelmäßigen Trainings- und
+  Übungsangeboten sowie Sportveranstaltungen,
 - die Förderung des Breiten-, Leistungs- und
   Wettkampfsports,
 - die sportliche Förderung von Kindern, Jugendlichen und
@@ -39,6 +44,10 @@ Der Satzungszweck wird insbesondere verwirklicht durch:
 - die Förderung der Nachwuchs- und Jugendarbeit,
 - weitere geeignete Maßnahmen zur Förderung des Sports.
 
+Der Verein kann alle Aktivitäten entfalten, die geeignet
+sind, seinen Zweck zu verwirklichen.
+Der Schwerpunkt auf Fahrrad-Trial schließt andere
+Radsportarten und sportbezogene Aktivitäten nicht aus.
 Der Verein kann zur Verwirklichung seines Zwecks mit anderen
 gemeinnützigen Organisationen, öffentlichen Einrichtungen,
 Schulen und Sportverbänden zusammenarbeiten.
@@ -58,7 +67,7 @@ Vereins.
 Es darf keine Person durch Ausgaben, die dem Zweck des
 Vereins fremd sind, oder durch unverhältnismäßig hohe
 Vergütungen begünstigt werden.
-Der Verein ist politisch und konfessionell neutral.
+Der Verein ist parteipolitisch und konfessionell neutral.
 Er ist offen für alle am Radsport interessierten Menschen.
 
 
@@ -206,14 +215,25 @@ Wiederwahl ist zulässig.
 Die Abberufung eines Vorstandsmitglieds durch die
 Mitgliederversammlung ist nur aus wichtigem Grund im Sinne
 des § 27 Abs. 2 BGB zulässig.
+Ein wichtiger Grund liegt insbesondere bei grober
+Pflichtverletzung oder Unfähigkeit zur ordnungsgemäßen
+Geschäftsführung vor.
+Der Abberufungsbeschluss bedarf einer Mehrheit von 3/4 der
+abgegebenen gültigen Stimmen.
+Über die Abberufung kann nur beschlossen werden, wenn sie in
+der Einladung ausdrücklich als Tagesordnungspunkt
+angekündigt wurde.
 Dies gilt auch für die Abberufung mehrerer oder sämtlicher
 Vorstandsmitglieder.
-Der wichtige Grund muss für jedes betroffene
-Vorstandsmitglied vorliegen.
+Der wichtige Grund und die erforderliche Mehrheit müssen für
+jedes betroffene Vorstandsmitglied vorliegen.
 Der Vorstand führt die laufenden Geschäfte des Vereins
 eigenverantwortlich.
 Die Mitgliederversammlung kann ihm keine Einzelweisungen zur
 laufenden Geschäftsführung erteilen.
+Das Recht der Mitgliederversammlung, über Angelegenheiten in
+ihrer satzungsmäßigen Zuständigkeit zu beschließen und die
+Satzung zu ändern, bleibt unberührt.
 Der Vorstand entscheidet eigenverantwortlich über die
 Organisation, Ausgestaltung und Durchführung der
 Vereinsaktivitäten sowie über die Verwendung der
@@ -269,6 +289,8 @@ Eintragung oder Anerkennung verlangt werden, sofern diese
 ausschließlich redaktioneller oder formaler Natur sind und
 den Vereinszweck sowie die grundlegende Vereinsstruktur
 nicht verändern.
+Über solche Änderungen informiert der Vorstand die nächste
+Mitgliederversammlung.
 
 
 **§ 11 Beiträge**
@@ -382,14 +404,19 @@ Vorstandsmitglieder und andere für den Verein tätige
 Mitglieder haften dem Verein und seinen Mitgliedern
 gegenüber nur bei Vorsatz und grober Fahrlässigkeit, soweit
 gesetzlich zulässig.
+Die gesetzlichen Haftungsprivilegien der §§ 31a und 31b BGB
+bleiben unberührt.
 Werden sie wegen einer Tätigkeit für den Verein von Dritten
 in Anspruch genommen, stellt der Verein sie von diesen
 Ansprüchen frei, soweit sie im Rahmen ihrer satzungsgemäßen
-Aufgaben gehandelt und weder vorsätzlich noch grob
-fahrlässig gehandelt haben und die Freistellung gesetzlich
+Aufgaben gehandelt haben und die Freistellung gesetzlich
 zulässig ist.
+Dies gilt nicht bei vorsätzlichem oder grob fahrlässigem
+Handeln.
 Der Verein sorgt im Rahmen seiner finanziellen Möglichkeiten
-für einen angemessenen Versicherungsschutz.
+für angemessenen Haftpflichtversicherungsschutz und prüft
+ergänzenden Vermögensschaden-Haftpflichtschutz für
+Organmitglieder (D&O).
 
 
 **§ 15 Auflösung des Vereins**
@@ -420,9 +447,11 @@ Die Liquidation erfolgt durch den Vorstand des Vereins.
 **§ 16 Verbandsmitgliedschaften**
 
 Der Verein strebt die Mitgliedschaft im Stadtsportbund
-Leipzig e.V., im Landessportbund Sachsen e.V. und im
-Sächsischen Radfahrer-Bund e.V. als zuständigem
-Landesfachverband von German Cycling e.V. an.
+Leipzig e.V. und im Landessportbund Sachsen e.V. sowie die
+Mitgliedschaft im Sächsischen Radfahrer-Bund e.V. (SRB) als
+zuständigem Landesfachverband von German Cycling e.V. an.
+Über den SRB soll damit die Anbindung an den deutschen
+Radsportdachverband German Cycling e.V. erfolgen.
 Der Vorstand stellt die hierfür erforderlichen
 Aufnahmeanträge und entscheidet über weitere
 Verbandsmitgliedschaften sowie über Beitritte und Austritte.
