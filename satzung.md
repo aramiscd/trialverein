@@ -183,10 +183,14 @@ Die Mitgliederversammlung fasst ihre Beschlüsse mit
 einfacher Stimmenmehrheit der abgegebenen, gültigen Stimmen.
 Enthaltungen und ungültige Stimmen werden nicht gezählt.
 Satzungsänderungen bedürfen einer Mehrheit von 3/4 der
-anwesenden stimmberechtigten Mitglieder.
-Änderungen des Vereinszwecks bedürfen der Zustimmung aller
+anwesenden oder elektronisch teilnehmenden stimmberechtigten
 Mitglieder.
+Änderungen des Vereinszwecks bedürfen der Zustimmung aller
+Mitglieder; die Zustimmung der nicht erschienenen Mitglieder
+muss in Textform erfolgen.
 Für die Durchführung der Wahlen gilt die Wahlordnung.
+Die Wahlordnung und ihre Änderungen beschließt die
+Mitgliederversammlung.
 Von der Mitgliederversammlung ist ein Protokoll anzufertigen
 und von 2 vertretungsberechtigten Vorstandsmitgliedern zu
 unterzeichnen.
@@ -198,7 +202,7 @@ Eine außerordentliche Mitgliederversammlung ist
 durchzuführen, wenn es im Interesse des Vereins erforderlich
 ist, oder wenn es mindestens 1/3 aller stimmberechtigten
 Vereinsmitglieder unter Angabe des Zwecks und des Grundes
-gegenüber dem Vorstand in Textform verlangen.
+gegenüber dem Vorstand schriftlich verlangen.
 Die Einberufung erfolgt in Textform unter Angabe der
 Tagesordnung durch den Vorstand mit einer Frist von 2
 Wochen.
@@ -261,6 +265,10 @@ Ist nur noch ein Vorstandsmitglied im Amt, ist dieses
 berechtigt, eine Mitgliederversammlung zur Ergänzung des
 Vorstands einzuberufen.
 Für diese Einberufung ist es allein vertretungsberechtigt.
+Abweichend von der vorstehenden Beschlussfähigkeitsregel ist
+das verbliebene Vorstandsmitglied allein beschlussfähig,
+soweit es ausschließlich um die Bestellung eines
+Ersatzmitglieds nach den folgenden Sätzen geht.
 Beschlüsse werden mit einfacher Mehrheit der abgegebenen
 gültigen Stimmen gefasst.
 Enthaltungen werden nicht gezählt.
@@ -316,13 +324,15 @@ Die Beitragsordnung kann auch weitere Regelungen wie
 Zahlungsmodalitäten und Fälligkeiten enthalten.
 Ehrenmitglieder können durch Beschluss des Vorstandes von
 der Beitragspflicht befreit werden.
-Gebühren können erhoben werden für die Finanzierung
-besonderer Angebote des Vereins, die über die allgemeinen
-mitgliedschaftlichen Leistungen des Vereins hinausgehen.
-Umlagen können bei einem besonderen Finanzbedarf des Vereins
-erhoben werden.
-Sie dürfen pro Mitglied das Dreifache des jährlichen
-Mitgliedsbeitrags nicht überschreiten.
+Gebühren können für die Inanspruchnahme besonderer
+Angebote des Vereins erhoben werden, die über die
+allgemeinen mitgliedschaftlichen Leistungen hinausgehen.
+Die Gebühren sind in der Beitragsordnung festzulegen.
+Umlagen können bei einem besonderen, nicht durch laufende
+Einnahmen gedeckten Finanzbedarf des Vereins erhoben werden.
+Sie dürfen insgesamt innerhalb eines Kalenderjahres pro
+Mitglied das Dreifache des für das jeweilige Mitglied
+geltenden jährlichen Mitgliedsbeitrags nicht überschreiten.
 Die Aufnahme Minderjähriger bedarf der Zustimmung der
 gesetzlichen Vertreter, die mit dem minderjährigen Mitglied
 für die Entrichtung des Mitgliedsbeitrages dem Verein
@@ -387,6 +397,9 @@ Bei Entscheidungen über die Vergütung oder den Abschluss von
 Verträgen mit einem Vorstandsmitglied ist das betroffene
 Vorstandsmitglied von Beratung und Abstimmung
 ausgeschlossen.
+In der Mitgliederversammlung ist das betroffene
+Vorstandsmitglied von Beratung und Abstimmung
+ausgeschlossen, soweit § 34 BGB dies vorsieht.
 Stehen nicht mindestens zwei unbefangene Vorstandsmitglieder
 zur Verfügung, entscheidet die Mitgliederversammlung.
 Sie bestimmt auch, wer den Verein beim Abschluss des
