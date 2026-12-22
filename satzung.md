@@ -1,6 +1,8 @@
-**Vor der Beschlussfassung der Satzung sollte diese zur
-Vorprüfung beim Amtsgericht und beim zuständigen Finanzamt
-eingereicht werden \!\!\!**
+**Vor der Beschlussfassung sollte der Satzungsentwurf mit
+dem zuständigen Finanzamt abgestimmt werden.**
+
+**Die Prüfung durch das Registergericht erfolgt im
+Eintragungsverfahren.**
 
 # Satzung
 
@@ -121,8 +123,8 @@ beschlossen werden, wenn das Mitglied
 
 - Bestimmungen der Satzung, Ordnungen oder die Interessen
   des Vereins erheblich oder wiederholt verletzt,
-- Anordnungen oder Beschlüsse der Vereinsorgane nicht
-  befolgt,
+- rechtmäßige Anordnungen oder Beschlüsse der Vereinsorgane
+  nicht befolgt,
 - mit der Zahlung seiner finanziellen Verpflichtungen
   gegenüber dem Verein trotz zweimaliger Mahnung in Textform
   im Rückstand ist.
@@ -225,10 +227,15 @@ anwesenden stimmberechtigten Mitglieder.
 Über die Abberufung kann nur beschlossen werden, wenn sie in
 der Einladung ausdrücklich als Tagesordnungspunkt
 angekündigt wurde.
+Das betroffene Vorstandsmitglied muss vor der Abstimmung
+Gelegenheit zur Stellungnahme erhalten.
 Dies gilt auch für die Abberufung mehrerer oder sämtlicher
 Vorstandsmitglieder.
 Der wichtige Grund und die erforderliche Mehrheit müssen für
-jedes betroffene Vorstandsmitglied vorliegen.
+jedes betroffene Vorstandsmitglied gesondert vorliegen.
+Ein bloßer Vertrauensverlust oder unterschiedliche
+Auffassungen zur Vereinsführung genügen für sich allein
+nicht.
 Der Vorstand führt die laufenden Geschäfte des Vereins
 eigenverantwortlich und im Rahmen der Satzung.
 Die Mitgliederversammlung kann ihm keine Einzelweisungen zur
@@ -302,8 +309,9 @@ Der Vorstand kann hierzu eine Beitragsordnung beschließen
 und ändern.
 Er kann darin unterschiedliche Beitragsgruppen festlegen.
 Soweit der Verein Sportfördermittel des Landessportbundes
-Sachsen beantragt, müssen die Beiträge mindestens die
-hierfür geltenden Mindestbeiträge erreichen.
+Sachsen beantragt, müssen die Mitgliedsbeiträge mindestens
+die jeweils geltenden Mindestmitgliedsbeiträge des
+Landessportbundes Sachsen erreichen.
 Die Beitragsordnung kann auch weitere Regelungen wie
 Zahlungsmodalitäten und Fälligkeiten enthalten.
 Ehrenmitglieder können durch Beschluss des Vorstandes von
@@ -398,7 +406,7 @@ Vom Vorstand können per Beschluss im Rahmen der
 steuerrechtlichen Möglichkeiten Grenzen über die Höhe des
 Aufwendungsersatzes nach § 670 BGB festgesetzt werden.
 Der Vorstand kann eine Finanzordnung erlassen und ändern,
-die weitere Einzelzheiten regelt.
+die weitere Einzelheiten regelt.
 
 
 **§ 14 Haftung**
@@ -411,12 +419,15 @@ Zwingende gesetzliche Haftung bleibt unberührt.
 Die gesetzlichen Haftungsprivilegien der §§ 31a und 31b BGB
 bleiben unberührt.
 Werden sie wegen einer Tätigkeit für den Verein von Dritten
-in Anspruch genommen, stellt der Verein sie von diesen
-Ansprüchen frei, soweit sie im Rahmen ihrer satzungsgemäßen
-Aufgaben gehandelt haben und die Freistellung gesetzlich
-zulässig ist.
+auf Schadensersatz in Anspruch genommen, unterstützt der
+Verein sie bei der Abwehr der Ansprüche und stellt sie im
+Innenverhältnis frei, soweit sie im Rahmen ihrer
+satzungsgemäßen Aufgaben gehandelt haben und die
+Freistellung gesetzlich zulässig ist.
 Dies gilt nicht bei vorsätzlichem oder grob fahrlässigem
 Handeln.
+Die Haftung gegenüber Dritten wird dadurch nicht
+ausgeschlossen.
 Der Verein sorgt im Rahmen seiner finanziellen Möglichkeiten
 für angemessenen Haftpflichtversicherungsschutz und prüft
 ergänzenden Vermögensschaden-Haftpflichtschutz für
@@ -454,18 +465,19 @@ Die Liquidation erfolgt durch den Vorstand des Vereins.
 Der Verein soll Mitglied im Stadtsportbund Leipzig e.V.,
 im Landessportbund Sachsen e.V. und im Sächsischen
 Radfahrer-Bund e.V. (SRB) werden.
-Die Aufnahme in den SRB setzt nach dessen Verbandsregelungen
-die Mitgliedschaft im Landessportbund Sachsen voraus.
-Der SRB ist der zuständige Landesfachverband und gehört zum
-deutschen Radsportdachverband German Cycling e.V.
-Die Mitgliedschaft im SRB bindet den Verein damit in German
-Cycling ein.
+Der SRB ist der zuständige Landesfachverband für den
+Radsport in Sachsen und Mitglied im Bund Deutscher
+Radfahrer e.V. (German Cycling).
+Die Aufnahme in den SRB setzt nach dessen
+Verbandsregelungen die Mitgliedschaft im Landessportbund
+Sachsen voraus.
 Der Vorstand stellt die hierfür erforderlichen
 Aufnahmeanträge zeitnah nach Eintragung des Vereins und
 Anerkennung der Gemeinnützigkeit.
 Dabei berücksichtigt er die Reihenfolge und Voraussetzungen
-der Verbände, insbesondere die erforderliche Mitgliedschaft
-im Landessportbund Sachsen vor der Aufnahme in den SRB.
+der Verbände: zunächst die Aufnahme in den Stadtsportbund
+Leipzig, anschließend in den Landessportbund Sachsen und
+danach in den SRB.
 Über weitere Verbandsmitgliedschaften sowie über Beitritte
 und Austritte entscheidet der Vorstand.
 Mit dem Beitritt erkennt der Verein die Satzungen und
