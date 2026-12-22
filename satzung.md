@@ -46,6 +46,7 @@ Der Satzungszweck wird insbesondere verwirklicht durch:
 
 Der Verein kann alle Aktivitäten entfalten, die geeignet
 sind, seinen Zweck zu verwirklichen.
+Die genannten Maßnahmen sind nicht abschließend.
 Der Schwerpunkt auf Fahrrad-Trial schließt andere
 Radsportarten und sportbezogene Aktivitäten nicht aus.
 Der Verein kann zur Verwirklichung seines Zwecks mit anderen
@@ -68,7 +69,7 @@ Es darf keine Person durch Ausgaben, die dem Zweck des
 Vereins fremd sind, oder durch unverhältnismäßig hohe
 Vergütungen begünstigt werden.
 Der Verein ist parteipolitisch und konfessionell neutral.
-Er ist offen für alle am Radsport interessierten Menschen.
+Er ist offen für alle am Sport interessierten Menschen.
 
 
 **§ 4 Rechtsgrundlagen**
@@ -119,11 +120,11 @@ Kalenderjahres möglich.
 Der Ausschluss eines Mitglieds kann durch den Vorstand
 beschlossen werden, wenn das Mitglied
 
-* Bestimmungen der Satzung, Ordnungen oder die Interessen
+- Bestimmungen der Satzung, Ordnungen oder die Interessen
   des Vereins erheblich oder wiederholt verletzt,
-* Anordnungen oder Beschlüsse der Vereinsorgane nicht
+- Anordnungen oder Beschlüsse der Vereinsorgane nicht
   befolgt,
-* mit der Zahlung seiner finanziellen Verpflichtungen
+- mit der Zahlung seiner finanziellen Verpflichtungen
   gegenüber dem Verein trotz zweimaliger Mahnung in Textform
   im Rückstand ist.
 
@@ -131,15 +132,17 @@ beschlossen werden, wenn das Mitglied
 des betroffenen Mitglieds.
 Der Beschluss ist schriftlich zu begründen und dem Mitglied
 bekannt zu geben.
+Der Ausschluss wird mit Zugang des Beschlusses wirksam.
 Ein vereinsinternes Beschwerdeverfahren findet nicht statt.
+Der Rechtsweg bleibt unberührt.
 
 
 **§ 7 Organe des Vereins**
 
 Organe des Vereins sind
 
-* die Mitgliederversammlung,
-* der Vorstand.
+- die Mitgliederversammlung,
+- der Vorstand.
 
 
 **§ 8 Mitgliederversammlung**
@@ -147,10 +150,10 @@ Organe des Vereins sind
 Die Mitgliederversammlung ist insbesondere für folgende
 Vereinsangelegenheiten zuständig
 
-* Wahl, Abberufung, Entlastung des Vorstandes,
-* Beschlussfassung über Satzungsänderungen,
-* Vereinsauflösung,
-* weitere Aufgaben, soweit sich diese aus der Satzung oder
+- Wahl, Abberufung, Entlastung des Vorstandes,
+- Beschlussfassung über Satzungsänderungen,
+- Vereinsauflösung,
+- weitere Aufgaben, soweit sich diese aus der Satzung oder
   dem Gesetz ergeben.
 
 Die ordentliche Mitgliederversammlung findet einmal im Jahr
@@ -166,7 +169,7 @@ Bei Hybrid- und Onlineveranstaltungen ist in der Einladung
 anzugeben, wie die Mitglieder ihre Rechte im Wege der
 elektronischen Kommunikation ausüben können.
 Die Tagesordnung ist zu ergänzen, wenn ein Mitglied dies bis
-spätestens 2 Wochen vor dem angesetzten Termin schriftlich
+spätestens 2 Wochen vor dem angesetzten Termin in Textform
 beantragt.
 Der Vorstand informiert die Mitglieder über fristgerecht
 eingegangene Ergänzungen spätestens eine Woche vor der
@@ -219,7 +222,7 @@ Ein wichtiger Grund liegt insbesondere bei grober
 Pflichtverletzung oder Unfähigkeit zur ordnungsgemäßen
 Geschäftsführung vor.
 Der Abberufungsbeschluss bedarf einer Mehrheit von 3/4 der
-abgegebenen gültigen Stimmen.
+anwesenden stimmberechtigten Mitglieder.
 Über die Abberufung kann nur beschlossen werden, wenn sie in
 der Einladung ausdrücklich als Tagesordnungspunkt
 angekündigt wurde.
@@ -228,17 +231,16 @@ Vorstandsmitglieder.
 Der wichtige Grund und die erforderliche Mehrheit müssen für
 jedes betroffene Vorstandsmitglied vorliegen.
 Der Vorstand führt die laufenden Geschäfte des Vereins
-eigenverantwortlich.
+eigenverantwortlich und im Rahmen der Satzung.
 Die Mitgliederversammlung kann ihm keine Einzelweisungen zur
 laufenden Geschäftsführung erteilen.
-Das Recht der Mitgliederversammlung, über Angelegenheiten in
-ihrer satzungsmäßigen Zuständigkeit zu beschließen und die
-Satzung zu ändern, bleibt unberührt.
+Ihre gesetzlichen und satzungsmäßigen Zuständigkeiten
+bleiben unberührt.
 Der Vorstand entscheidet eigenverantwortlich über die
 Organisation, Ausgestaltung und Durchführung der
 Vereinsaktivitäten sowie über die Verwendung der
-Vereinsmittel im Rahmen des Vereinszwecks und der
-verfügbaren finanziellen Mittel.
+Vereinsmittel im Rahmen des Vereinszwecks, des Haushalts und
+der verfügbaren finanziellen Mittel.
 Zu Vorstandsmitgliedern können nur volljährige
 Vereinsmitglieder gewählt werden.
 Der Verein wird gerichtlich und außergerichtlich durch
@@ -277,18 +279,17 @@ zuständig, soweit sie nicht einem anderen Organ per Satzung
 zugewiesen sind.
 Zu seinen Aufgaben zählen insbesondere die
 
-* Vorbereitung und Einberufung der Mitgliederversammlung
+- Vorbereitung und Einberufung der Mitgliederversammlung
   sowie Aufstellung der Tagesordnung,
-* Ausführung von Beschlüssen der Mitgliederversammlung,
-* Vorbereitung und Aufstellung des Haushaltsplanes,
+- Ausführung von Beschlüssen der Mitgliederversammlung,
+- Vorbereitung und Aufstellung des Haushaltsplanes,
   Buchführung, Jahresbericht, Jahresplanung.
 
 Der Vorstand ist berechtigt, Satzungsänderungen zu
-beschließen, die vom Registergericht oder Finanzamt zur
-Eintragung oder Anerkennung verlangt werden, sofern diese
-ausschließlich redaktioneller oder formaler Natur sind und
-den Vereinszweck sowie die grundlegende Vereinsstruktur
-nicht verändern.
+beschließen, die das Registergericht oder das Finanzamt
+verlangen, sofern diese ausschließlich redaktioneller oder
+formaler Natur sind und weder den Vereinszweck noch die
+grundlegende Vereinsstruktur verändern.
 Über solche Änderungen informiert der Vorstand die nächste
 Mitgliederversammlung.
 
@@ -301,6 +302,9 @@ entscheidet.
 Der Vorstand kann hierzu eine Beitragsordnung beschließen
 und ändern.
 Er kann darin unterschiedliche Beitragsgruppen festlegen.
+Soweit der Verein Sportfördermittel des Landessportbundes
+Sachsen beantragt, müssen die Beiträge mindestens die
+hierfür geltenden Mindestbeiträge erreichen.
 Die Beitragsordnung kann auch weitere Regelungen wie
 Zahlungsmodalitäten und Fälligkeiten enthalten.
 Ehrenmitglieder können durch Beschluss des Vorstandes von
@@ -385,7 +389,7 @@ einen Aufwendungsersatzanspruch nach § 670 BGB für solche
 Aufwendungen, die ihnen durch die Tätigkeit für den Verein
 entstanden sind.
 Hierzu gehören insbesondere Fahrtkosten, Reisekosten, Porto,
-Telefon usw..
+Telefon usw.
 Der Anspruch auf Aufwendungsersatz ist innerhalb einer Frist
 von 6 Monaten nach seiner Entstehung geltend zu machen.
 Erstattungen werden nur gewährt, wenn die Aufwendungen mit
@@ -404,6 +408,7 @@ Vorstandsmitglieder und andere für den Verein tätige
 Mitglieder haften dem Verein und seinen Mitgliedern
 gegenüber nur bei Vorsatz und grober Fahrlässigkeit, soweit
 gesetzlich zulässig.
+Zwingende gesetzliche Haftung bleibt unberührt.
 Die gesetzlichen Haftungsprivilegien der §§ 31a und 31b BGB
 bleiben unberührt.
 Werden sie wegen einer Tätigkeit für den Verein von Dritten
@@ -431,30 +436,34 @@ erfolgen.
 Der Beschluss über die Auflösung des Vereins bedarf einer
 Mehrheit von 90 % der abgegebenen gültigen Stimmen.
 Bei Auflösung oder Aufhebung des Vereins oder bei Wegfall
-steuerbegünstigter Zwecke fällt das Vermögen des Vereins an
-den Stadtsportbund Leipzig e.V., der es unmittelbar und
-ausschließlich für die Förderung des Sports zu verwenden
-hat.
-Sollte der Stadtsportbund Leipzig e.V. im Zeitpunkt des
-Vermögensanfalls nicht mehr steuerbegünstigt sein, fällt das
-Vermögen an eine juristische Person des öffentlichen Rechts
-oder eine andere steuerbegünstigte Körperschaft, die es
+seines steuerbegünstigten Zwecks fällt das Vermögen des
+Vereins an den Stadtsportbund Leipzig e.V., der es
 unmittelbar und ausschließlich für die Förderung des Sports
 zu verwenden hat.
+Sollte der Stadtsportbund Leipzig e.V. im Zeitpunkt des
+Vermögensanfalls nicht mehr bestehen oder nicht mehr
+steuerbegünstigt sein, fällt das Vermögen an eine
+juristische Person des öffentlichen Rechts oder eine andere
+steuerbegünstigte Körperschaft, die es unmittelbar und
+ausschließlich für die Förderung des Sports zu verwenden
+hat.
 Die Liquidation erfolgt durch den Vorstand des Vereins.
 
 
 **§ 16 Verbandsmitgliedschaften**
 
-Der Verein strebt die Mitgliedschaft im Stadtsportbund
-Leipzig e.V. und im Landessportbund Sachsen e.V. sowie die
-Mitgliedschaft im Sächsischen Radfahrer-Bund e.V. (SRB) als
-zuständigem Landesfachverband von German Cycling e.V. an.
-Über den SRB soll damit die Anbindung an den deutschen
-Radsportdachverband German Cycling e.V. erfolgen.
+Der Verein soll Mitglied im Stadtsportbund Leipzig e.V.,
+im Landessportbund Sachsen e.V. und im Sächsischen
+Radfahrer-Bund e.V. (SRB) werden.
+Der SRB ist der zuständige Landesfachverband und Mitglied im
+deutschen Radsportdachverband German Cycling e.V.
+Die Mitgliedschaft im SRB vermittelt damit die Anbindung an
+German Cycling.
 Der Vorstand stellt die hierfür erforderlichen
-Aufnahmeanträge und entscheidet über weitere
-Verbandsmitgliedschaften sowie über Beitritte und Austritte.
+Aufnahmeanträge zeitnah nach Eintragung des Vereins und
+Anerkennung der Gemeinnützigkeit.
+Über weitere Verbandsmitgliedschaften sowie über Beitritte
+und Austritte entscheidet der Vorstand.
 Mit dem Beitritt erkennt der Verein die Satzungen und
 Ordnungen des jeweiligen Verbandes an.
 
