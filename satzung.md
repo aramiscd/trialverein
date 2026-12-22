@@ -13,10 +13,10 @@ Eintragungsverfahren.**
 
 **§ 1 Name, Sitz und Geschäftsjahr**
 
-Der Verein führt den Namen "Trials Collective Leipzig".
+Der Verein führt den Namen „Trials Collective Leipzig“.
 Er hat seinen Sitz in Leipzig und soll in das
 Vereinsregister des Amtsgerichts Leipzig eingetragen werden.
-Nach der Eintragung führt er den Zusatz "e.V.".
+Nach der Eintragung führt er den Zusatz „e.V.“.
 Das Geschäftsjahr ist das Kalenderjahr.
 
 
