@@ -11,30 +11,35 @@ eingereicht werden \!\!\!**
 
 **§ 1 Name, Sitz und Geschäftsjahr**
 
-Der Verein führt den Namen
-"Trials Collective Leipzig e.V.".
-Er hat seinen Sitz in Leipzig und ist im Vereinsregister
-des Amtsgerichts Leipzig eingetragen.
+Der Verein führt den Namen "Trials Collective Leipzig".
+Er hat seinen Sitz in Leipzig und soll in das
+Vereinsregister des Amtsgerichts Leipzig eingetragen
+werden.
+Nach der Eintragung führt er den Zusatz "e.V.".
 Das Geschäftsjahr ist das Kalenderjahr.
 
 
 **§ 2 Zweck**
 
 Zweck des Vereins ist die Förderung des Sports,
-insbesondere des Radsports und des Fahrrad-Trials.
+insbesondere des Radsports mit dem Schwerpunkt
+Fahrrad-Trial (§ 52 Abs. 2 Satz 1 Nr. 21 AO).
+
 Der Satzungszweck wird insbesondere verwirklicht durch:
 
-* die Durchführung von Trainings-, Übungs- und
+- die Durchführung von Trainings-, Übungs- und
   Sportveranstaltungen,
-* die Förderung des Breiten-, Leistungs- und
+- die Förderung des Breiten-, Leistungs- und
   Wettkampfsports,
-* die sportliche Förderung von Kindern, Jugendlichen und
+- die sportliche Förderung von Kindern, Jugendlichen und
   Erwachsenen,
-* die Durchführung von Kursen, Workshops, Projekten und
-  Veranstaltungen,
-* die Förderung des Nachwuchs- und Leistungssports.
+- die Vermittlung und Verbesserung von Fahrtechnik und
+  sportlichen Fähigkeiten,
+- die Durchführung von Trainingslagern, Kursen, Workshops,
+  Projekten, Wettbewerben und Sportveranstaltungen,
+- die Förderung der Nachwuchs- und Jugendarbeit.
 
-Der Verein kann zur Verwirklichung seiner Zwecke mit
+Der Verein kann zur Verwirklichung seines Zwecks mit
 anderen gemeinnützigen Organisationen, öffentlichen
 Einrichtungen und Sportverbänden zusammenarbeiten.
 
@@ -44,16 +49,18 @@ Einrichtungen und Sportverbänden zusammenarbeiten.
 Der Verein verfolgt ausschließlich und unmittelbar
 gemeinnützige Zwecke im Sinne des Abschnitts
 „Steuerbegünstigte Zwecke“ der Abgabenordnung.
-Der Verein ist selbstlos tätig und verfolgt nicht in erster
+Der Verein ist selbstlos tätig; er verfolgt nicht in erster
 Linie eigenwirtschaftliche Zwecke.
 Mittel des Vereins dürfen nur für die satzungsgemäßen
-Zwecke verwendet werden. Die Mitglieder erhalten keine
-Zuwendungen aus Mitteln des Vereins.
+Zwecke verwendet werden.
+Die Mitglieder erhalten keine Zuwendungen aus Mitteln des
+Vereins.
 Es darf keine Person durch Ausgaben, die dem Zweck des
 Vereins fremd sind, oder durch unverhältnismäßig hohe
 Vergütungen begünstigt werden.
 Der Verein ist politisch und konfessionell neutral.
-Er ist offen für alle sportinteressierten Menschen.
+Er ist offen für alle am Fahrrad-Trial interessierten
+Menschen.
 
 
 **§ 4 Rechtsgrundlagen**
@@ -95,23 +102,22 @@ Stimmberechtigt sind Mitglieder ab 18 Jahren.
 
 **§ 6 Beendigung der Mitgliedschaft**
 
-Die Mitgliedschaft eines Vereinsmitglieds endet durch
-Austritt, Ausschluss oder Tod.
-Der Austritt kann nur zum 31.12. eines Kalenderjahres durch
-schriftliche Erklärung gegenüber dem Vorstand erklärt
-werden.
-Die Kündigung muss 4 Wochen vor Ende des jeweiligen Jahres
-erfolgen.
-Der Ausschluss eines ordentlichen Mitgliedes kann durch den
-Vorstand beschlossen werden, wenn das Mitglied
+Die Mitgliedschaft endet durch Austritt, Ausschluss oder
+Tod.
+Der Austritt ist gegenüber dem Vorstand in Textform zu
+erklären.
+Er ist mit einer Frist von vier Wochen zum Ende des
+Kalenderjahres möglich.
+Der Ausschluss eines Mitglieds kann durch den Vorstand
+beschlossen werden, wenn das Mitglied
 
 * Bestimmungen der Satzung, Ordnungen oder die Interessen
   des Vereins verletzt,
 * Anordnungen oder Beschlüsse der Vereinsorgane nicht
   befolgt,
 * mit der Zahlung seiner finanziellen Verpflichtungen
-  gegenüber dem Verein trotz zweimaliger schriftlicher
-  Mahnung im Rückstand ist.
+  gegenüber dem Verein trotz zweimaliger Mahnung in
+  Textform im Rückstand ist.
 
 Über den Ausschluss entscheidet der Vorstand nach Anhörung
 des betroffenen Mitglieds.
@@ -150,19 +156,24 @@ mitgeteilte E-Mail-Adresse oder postalische Anschrift des
 Mitglieds.
 Die Einladung erfolgt mit einer Frist von 4 Wochen und
 unter Bekanntgabe der vorläufigen Tagesordnung.
-Die Tagesordnung ist zu ergänzen, wenn ein Mitglied das
+Die Tagesordnung ist zu ergänzen, wenn ein Mitglied dies
 bis spätestens 2 Wochen vor dem angesetzten Termin
-schriftlich fordert.
-Die Ergänzungen sind zu Beginn der Mitgliederversammlung
-bekannt zu machen.
+schriftlich beantragt.
+Der Vorstand informiert die Mitglieder über fristgerecht
+eingegangene Ergänzungen spätestens eine Woche vor der
+Mitgliederversammlung in Textform.
+Über nicht fristgerecht angekündigte Tagesordnungspunkte
+können keine Beschlüsse gefasst werden.
 Die Mitgliederversammlung ist nach ordnungsgemäßer
 Einladung stets beschlussfähig.
 Die Mitgliederversammlung fasst ihre Beschlüsse mit
 einfacher Stimmenmehrheit der abgegebenen, gültigen
 Stimmen.
 Enthaltungen und ungültige Stimmen werden nicht gezählt.
-Satzungsänderungen bedürfen einer 3/4–Mehrheit der
+Satzungsänderungen bedürfen einer Mehrheit von 3/4 der
 anwesenden stimmberechtigten Mitglieder.
+Änderungen des Vereinszwecks bedürfen der Zustimmung aller
+Mitglieder.
 Für die Durchführung der Wahlen gilt die Wahlordnung.
 Von der Mitgliederversammlung ist ein Protokoll
 anzufertigen und von 2 vertretungsberechtigten
@@ -196,9 +207,10 @@ Wiederwahl ist zulässig.
 Die Abberufung eines Vorstandsmitglieds durch die
 Mitgliederversammlung ist nur aus wichtigem Grund im Sinne
 des § 27 Abs. 2 BGB zulässig.
-Die Mitgliederversammlung kann die laufende
-Geschäftsführung des Vorstands nicht durch Einzelweisungen
-an sich ziehen.
+Der Vorstand führt die laufenden Geschäfte des Vereins
+eigenverantwortlich.
+Die Mitgliederversammlung kann ihm keine Einzelweisungen
+zur laufenden Geschäftsführung erteilen.
 Zu Vorstandsmitgliedern können nur volljährige
 Vereinsmitglieder gewählt werden.
 Der Verein wird gerichtlich und außergerichtlich durch
@@ -207,20 +219,26 @@ Der Vorstand regelt seine interne Organisation und
 Aufgabenverteilung eigenständig.
 Er kann hierzu eine Geschäftsordnung beschließen.
 Der Vorstand ist beschlussfähig, wenn mindestens die Hälfte
-der Mitglieder anwesend sind.
-Beschlüsse werden mit einfacher Mehrheit gefasst.
-Enthaltungen und ungültige Stimmen werden nicht gezählt.
+seiner Mitglieder anwesend ist.
+Beschlüsse werden mit einfacher Mehrheit der abgegebenen
+gültigen Stimmen gefasst.
+Enthaltungen werden nicht gezählt.
+Beschlüsse können auch im Umlaufverfahren in Textform
+gefasst werden, wenn alle Vorstandsmitglieder dem Verfahren
+zustimmen.
 Näheres zur Beschlussfassung kann der Vorstand in einer
 Geschäftsordnung regeln.
 Mit Beendigung der Mitgliedschaft im Verein endet auch das
 Amt im Vorstand.
 Scheidet ein Vorstandsmitglied aus, kann der verbleibende
 Vorstand bis zur nächsten Mitgliederversammlung ein
-Ersatzmitglied bestellen. Das Ersatzmitglied muss
-Vereinsmitglied und volljährig sein.
+Ersatzmitglied bestellen.
+Das Ersatzmitglied muss Vereinsmitglied und volljährig
+sein.
 Die Mitgliederversammlung entscheidet über die Bestätigung
-der Bestellung. Wird die Bestätigung verweigert, endet das
-Amt mit Abschluss der Mitgliederversammlung.
+der Bestellung.
+Wird die Bestätigung verweigert, endet das Amt mit
+Abschluss der Mitgliederversammlung.
 Der Vorstand bleibt bis zur Neuwahl im Amt.
 Der Vorstand ist für alle Angelegenheiten des Vereins
 zuständig, soweit sie nicht einem anderen Organ per Satzung
@@ -248,6 +266,7 @@ Gebühren und Umlagen, über deren Höhe der Vorstand
 entscheidet.
 Der Vorstand kann hierzu eine Beitragsordnung beschließen
 und ändern.
+Er kann darin unterschiedliche Beitragsgruppen festlegen.
 Die Beitragsordnung kann auch weitere Regelungen wie
 Zahlungsmodalitäten und Fälligkeiten enthalten.
 Ehrenmitglieder können durch Beschluss des Vorstandes von
@@ -256,9 +275,9 @@ Gebühren können erhoben werden für die Finanzierung
 besonderer Angebote des Vereins, die über die allgemeinen
 mitgliedschaftlichen Leistungen des Vereins hinausgehen.
 Umlagen können bei einem besonderen Finanzbedarf des
-Vereins erhoben werden. Sie dürfen pro Mitglied das
-Dreifache des jährlichen Mitgliedsbeitrags nicht
-überschreiten.
+Vereins erhoben werden.
+Sie dürfen pro Mitglied das Dreifache des jährlichen
+Mitgliedsbeitrags nicht überschreiten.
 Die Aufnahme Minderjähriger bedarf der Zustimmung der
 gesetzlichen Vertreter, die mit dem minderjährigen Mitglied
 für die Entrichtung des Mitgliedsbeitrages dem Verein
@@ -285,7 +304,10 @@ Beitragsschuld besteht nicht.
 Der Vorstand ist befugt, zur Wahrnehmung der Aufgaben des
 Vereins einen hauptamtlichen Geschäftsführer zu bestellen
 und eine Geschäftsstelle mit hauptamtlichen Mitarbeitern zu
-führen.
+führen. Er kann dem Geschäftsführer bestimmte
+Aufgabenbereiche zur eigenständigen Erledigung übertragen
+und ihn hierfür zum besonderen Vertreter nach § 30 BGB
+bestellen.
 
 
 **§ 13 Vergütung für die Vereinstätigkeit**
@@ -295,8 +317,8 @@ ehrenamtlich ausgeübt.
 Bei Bedarf können Vereinsämter und Organämter im Rahmen der
 haushaltsrechtlichen Möglichkeiten entgeltlich auf der
 Grundlage eines Dienstvertrages oder gegen Zahlung einer
-Aufwandsentschädigung nach § 3 Nr. 26a EStG ausgeübt
-werden.
+angemessenen Aufwandsentschädigung ausgeübt werden.
+Dabei sind die steuerrechtlichen Vorgaben zu beachten.
 Vereinsämter und Organämter können neben der Vergütung für
 die Vereinstätigkeit als Übungsleiter tätig werden.
 Für diese Tätigkeit ist ein Übungsleitervertrag
@@ -320,6 +342,11 @@ Bei Entscheidungen über die Vergütung oder den Abschluss
 von Verträgen mit einem Vorstandsmitglied ist das
 betroffene Vorstandsmitglied von Beratung und Abstimmung
 ausgeschlossen.
+Stehen nicht mindestens zwei unbefangene
+Vorstandsmitglieder zur Verfügung, entscheidet die
+Mitgliederversammlung.
+Sie bestimmt auch, wer den Verein beim Abschluss des
+Vertrags vertritt.
 Im Übrigen haben die Mitglieder und Mitarbeiter des Vereins
 einen Aufwendungsersatzanspruch nach § 670 BGB für solche
 Aufwendungen, die ihnen durch die Tätigkeit für den Verein
@@ -345,12 +372,11 @@ Vorstandsmitglieder und andere für den Verein tätige
 Mitglieder haften dem Verein und seinen Mitgliedern
 gegenüber nur bei Vorsatz und grober Fahrlässigkeit, soweit
 gesetzlich zulässig.
-Werden sie wegen ihrer Tätigkeit für den Verein von Dritten
+Werden sie wegen einer Tätigkeit für den Verein von Dritten
 in Anspruch genommen, stellt der Verein sie von diesen
-Ansprüchen frei, soweit sie nicht vorsätzlich oder grob
-fahrlässig gehandelt haben und die Inanspruchnahme nicht
-auf einem eigenen Fehlverhalten beruht, das von dieser
-Haftungsbegrenzung ausgenommen ist.
+Ansprüchen frei, soweit sie im Rahmen ihrer satzungsgemäßen
+Tätigkeit gehandelt und weder vorsätzlich noch grob
+fahrlässig gehandelt haben.
 Der Verein sorgt im Rahmen seiner finanziellen
 Möglichkeiten für einen angemessenen Versicherungsschutz.
 
@@ -366,18 +392,32 @@ Ankündigung des Tagesordnungspunktes
 „Auflösung des Vereins“ erfolgen.
 Der Beschluss über die Auflösung des Vereins bedarf einer
 Mehrheit von 90 % der abgegebenen gültigen Stimmen.
-Eine Änderung oder Aufhebung der vorstehenden Regelungen
-zur Auflösung des Vereins bedarf einer Zustimmung von
-mindestens 90 % aller stimmberechtigten Vereinsmitglieder.
-Bei Auflösung oder bei Wegfall steuerbegünstigter Zwecke
-fällt das Vermögen des Vereins an den Stadtsportbund
-Leipzig e.V. der es unmittelbar und ausschließlich für
-gemeinnützige, mildtätige oder kirchliche Zwecke zu
-verwenden hat.
+Bei Auflösung oder Aufhebung des Vereins oder bei Wegfall
+steuerbegünstigter Zwecke fällt das Vermögen des Vereins an
+den Stadtsportbund Leipzig e.V., der es unmittelbar und
+ausschließlich für gemeinnützige, mildtätige oder
+kirchliche Zwecke zu verwenden hat.
+Sollte der Stadtsportbund Leipzig e.V. im Zeitpunkt des
+Vermögensanfalls nicht mehr steuerbegünstigt sein, fällt
+das Vermögen an eine juristische Person des öffentlichen
+Rechts oder eine andere steuerbegünstigte Körperschaft
+zwecks Verwendung für die Förderung des Sports.
 Die Liquidation erfolgt durch den Vorstand des Vereins.
 
 
-**§ 16 Inkrafttreten der Satzung**
+**§ 16 Verbandsmitgliedschaften**
+
+Der Verein strebt die Mitgliedschaft im Stadtsportbund
+Leipzig e.V., im Landessportbund Sachsen e.V. und im
+Sächsischen Radfahrer-Bund e.V. als zuständigem
+Landesverband von German Cycling an.
+Über den Beitritt und Austritt aus Verbänden entscheidet
+der Vorstand.
+Mit dem Beitritt erkennt der Verein die Satzungen und
+Ordnungen des jeweiligen Verbandes an.
+
+
+**§ 17 Inkrafttreten der Satzung**
 
 Diese Satzung tritt mit Wirkung vom 01.01.2027 in Kraft.
 Änderungen der Satzung treten mit ihrer Eintragung in das
