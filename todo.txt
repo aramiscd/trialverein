@@ -1,3 +1,4 @@
+- wahlordnung in der satzung präzisieren oder auslagern
 - d&o versicherung (directors&officers)
   - schützt bei
     - Fehler bei Fördermittelanträgen und deren Verwendung,
