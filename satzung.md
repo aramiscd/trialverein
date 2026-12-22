@@ -90,9 +90,8 @@ keine andere Zuständigkeit festlegt.
 Mitglied des Vereins kann jede natürliche Person werden.
 Bei Minderjährigen ist die Zustimmung der gesetzlichen
 Vertreter erforderlich.
-Der Antrag auf Mitgliedschaft wird mittels schriftlichem
-Antrag gestellt.
-Über den schriftlichen Aufnahmeantrag entscheidet der
+Der Antrag auf Mitgliedschaft wird in Textform gestellt.
+Über den Aufnahmeantrag entscheidet der
 Vorstand.
 Bei Ablehnung des Aufnahmeantrages ist der Vorstand nicht
 verpflichtet, dem Antragsteller die Gründe mitzuteilen.
@@ -455,13 +454,18 @@ Die Liquidation erfolgt durch den Vorstand des Vereins.
 Der Verein soll Mitglied im Stadtsportbund Leipzig e.V.,
 im Landessportbund Sachsen e.V. und im Sächsischen
 Radfahrer-Bund e.V. (SRB) werden.
-Der SRB ist der zuständige Landesfachverband und Mitglied im
+Die Aufnahme in den SRB setzt nach dessen Verbandsregelungen
+die Mitgliedschaft im Landessportbund Sachsen voraus.
+Der SRB ist der zuständige Landesfachverband und gehört zum
 deutschen Radsportdachverband German Cycling e.V.
-Die Mitgliedschaft im SRB vermittelt damit die Anbindung an
-German Cycling.
+Die Mitgliedschaft im SRB bindet den Verein damit in German
+Cycling ein.
 Der Vorstand stellt die hierfür erforderlichen
 Aufnahmeanträge zeitnah nach Eintragung des Vereins und
 Anerkennung der Gemeinnützigkeit.
+Dabei berücksichtigt er die Reihenfolge und Voraussetzungen
+der Verbände, insbesondere die erforderliche Mitgliedschaft
+im Landessportbund Sachsen vor der Aufnahme in den SRB.
 Über weitere Verbandsmitgliedschaften sowie über Beitritte
 und Austritte entscheidet der Vorstand.
 Mit dem Beitritt erkennt der Verein die Satzungen und
